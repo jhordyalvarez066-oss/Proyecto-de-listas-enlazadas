@@ -1,0 +1,3 @@
+tkinter
+# tkinter viene incluido con Python 3.x en Windows
+# No necesitas instalar ningún paquete externo
